@@ -1,4 +1,6 @@
 With this tool, you can lock and unlock your desktop with Bluetooth.
+When your phone is away from the desktop, your desktop will be locked automatically
+
 1. Turn on Bluetooth on your phone or gadget
 1. Enter the Bluetooth section of the desktop app and click on the name of your device (if not found, click on update)
 1. Answer the questions about synchronization in a positive way
